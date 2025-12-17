@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+.poe-trade-saver-root {
+    font-size: 18px !important;
+}
+
+.poe-primary-btn {
+    background-color: rgb(15, 48, 77);
+    border: 1px solid rgb(76, 76, 125);
+    border-radius: 0px;
+    box-sizing: border-box;
+    color: rgb(226, 226, 226);
+    cursor: pointer;
+    font-family: FontinSmallcaps, sans-serif;
+    padding: 6px 12px;
+    height: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    white-space: nowrap;
+    user-select: none;
+}
+.poe-primary-btn:hover {
+    background-color: #133d62;
+}
+
+.poe-secondary-btn {
+    background-color: rgb(30, 33, 36);
+    border: 0;
+    border-radius: 0px;
+    box-sizing: border-box;
+    color: rgb(226, 226, 226);
+    cursor: pointer;
+    font-family: FontinSmallcaps, sans-serif;
+    padding: 6px 12px;
+    height: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    white-space: nowrap;
+    user-select: none;
+}
+.poe-secondary-btn:hover {
+    background-color: rgb(45, 49, 54);
+}
+
+.poe-btn-text {
+    box-sizing: border-box;
+    color: rgb(226, 226, 226);
+    font-family: FontinSmallcaps, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    text-align: center;
+}
+
+.poe-text {
+    box-sizing: border-box;
+    color: rgb(163, 141, 109);
+    font-family: FontinSmallcaps, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    text-align: center;
+}
+
+.poe-container {
+    background-color: black;
+    border: 2px solid rgb(30, 33, 36);
+}
+
+.poe-input {
+    background-color: rgb(30, 33, 36);
+    border: 1px solid rgb(76, 76, 125);
+    box-sizing: border-box;
+    color: #e2e2e2;
+    font-family: FontinSmallcaps, sans-serif;
+    font-size: 14px; /* Matching poe-text size approximately */
+    padding: 8px 12px;
+    width: 100%;
+}
+.poe-input:focus {
+    outline: none;
+    border-color: #a38d6d;
+}
+.poe-input::placeholder {
+    color: #e2e2e2;
+}
+.poe-input:focus::placeholder {
+    color: #a8a8a8;
+}
